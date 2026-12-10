@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+qa/
+
+_backup-batinwellness-v2/
+
+# a-eweb
+assets-original/
+qa-live/
+audit/
+*.log
+qa-local/

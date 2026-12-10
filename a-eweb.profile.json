@@ -1,0 +1,17 @@
+{
+  "site": "ayurvedagrambali",
+  "originalUrl": "https://ayurvedagrambali.com",
+  "originalDomain": "ayurvedagrambali.com",
+  "siteType": "single-page",
+  "industry": "ayurveda wellness retreat",
+  "fonts": { "logoFont": "Belleza", "allowed": ["Belleza"], "maxFamilies": 1 },
+  "colours": { "brand": ["#002868", "#c9a85c"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 56, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#101 Luxury Editorial", "supporting": ["#16 3D / Spatial UI"], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#39 Parallax Layering", "#72 Scroll-Triggered Animation Design"] },
+  "pages": ["/"],
+  "notes": ["Logo is a 276x52 PNG only (Wix); Optima-like wordmark -> Belleza. Stray batinwellness v2 files backed up in _backup-batinwellness-v2/."]
+}

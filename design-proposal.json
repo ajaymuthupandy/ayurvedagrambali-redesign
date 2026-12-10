@@ -1,0 +1,13 @@
+{
+  "site": "ayurvedagrambali",
+  "industry": "ayurveda wellness retreat",
+  "style": { "primary": "#101 Luxury Editorial", "supporting": ["#16 3D / Spatial UI"], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#39 Parallax Layering", "#72 Scroll-Triggered Animation Design"] },
+  "fonts": ["Belleza"],
+  "palette": ["#002868", "#c9a85c", "#f6f1e7"],
+  "hero": "full-bleed jungle infinity pool with pointer-driven 3D depth layers, gold sun-ray + water-line motif drawn from the logo, kinetic serif-less title",
+  "sections": ["depth hero", "navy inclusions panel + tilted image stack", "draggable 3D ring carousel of packages", "navy stats with counting numerals over terraces", "split unique pillars with badges", "fanned 3D award cards + press marquee", "terrace CTA"],
+  "motifs": ["gold sun rays", "horizontal water lines from logo"],
+  "components": ["DepthHero", "Ring3D", "TiltCard", "CountUp", "Marquee", "FilterGrid", "HoverRevealList"],
+  "header": "non-sticky ivory, logo left, menu centre-right, gold book button",
+  "footer": "compact navy, logo + links + contact one row"
+}
