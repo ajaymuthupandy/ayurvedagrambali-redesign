@@ -49,3 +49,6 @@ qa-live/
 audit/
 *.log
 qa-local/
+
+.vercel
+.env*
